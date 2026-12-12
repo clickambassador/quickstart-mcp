@@ -104,3 +104,11 @@ test("live: the hosted endpoint refuses a call without a token", { skip: process
   });
   assert.equal(res.status, 401);
 });
+
+test("every tool named in the docs is an operation of the API document", () => {
+  for (const file of ["README.md", "PROMPTS.md"]) {
+    const names = readFileSync(join(root, file), "utf8").match(/`[a-z]+(_[a-z]+)+`/g) ?? [];
+    const unknown = names.map((n) => n.slice(1, -1)).filter((n) => !flagsOf[n] && !["dry_run", "idempotency_key", "rate_limited", "not_found"].includes(n));
+    assert.deepEqual(unknown, [], file);
+  }
+});
