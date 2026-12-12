@@ -1,0 +1,13 @@
+{
+  "inputs": [
+    { "id": "clickambassador-token", "type": "promptString", "description": "Click Ambassador API token", "password": true }
+  ],
+  "servers": {
+    "clickambassador": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@clickambassador/mcp", "--no-money"],
+      "env": { "CLICKAMBASSADOR_API_KEY": "${input:clickambassador-token}" }
+    }
+  }
+}

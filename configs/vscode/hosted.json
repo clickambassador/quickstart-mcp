@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "id": "clickambassador-token", "type": "promptString", "description": "Click Ambassador API token", "password": true }
+  ],
+  "servers": {
+    "clickambassador": {
+      "type": "http",
+      "url": "https://clickambassador.com/api/mcp",
+      "headers": { "Authorization": "Bearer ${input:clickambassador-token}" }
+    }
+  }
+}

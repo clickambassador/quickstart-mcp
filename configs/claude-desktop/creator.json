@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "clickambassador": {
+      "command": "npx",
+      "args": ["-y", "@clickambassador/mcp", "--audience", "creator", "--no-money"],
+      "env": { "CLICKAMBASSADOR_API_KEY": "ca_cre_REPLACE_ME" }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clickambassador": {
+      "url": "https://clickambassador.com/api/mcp",
+      "headers": { "Authorization": "Bearer ${env:CLICKAMBASSADOR_API_KEY}" }
+    }
+  }
+}
