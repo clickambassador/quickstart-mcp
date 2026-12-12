@@ -16,7 +16,7 @@ Read:
 - [ ] "List my campaigns with status, budget and spend, as a table." (`campaigns_list`)
 - [ ] "How is the campaign '<name>' doing? Views, publications, cost per thousand views." (`analytics_campaign_get`)
 - [ ] "Who applied to '<name>' and is waiting for approval? Summarise each creator in one line."
-      (`participations_list` with `status: pending_approval`)
+      (`participations_list`, once with `status: applied` and once with `status: pending_approval`: both mean waiting)
 - [ ] "Find creators on TikTok in the US with more than 10,000 followers who post about cooking." (`creators_search`)
 - [ ] "What did we spend this month, by campaign?" (`analytics_organization_get`)
 
