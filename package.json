@@ -6,14 +6,19 @@
   "license": "MIT",
   "author": "Click Ambassador (https://clickambassador.com)",
   "homepage": "https://clickambassador.com/developers",
-  "repository": { "type": "git", "url": "git+https://github.com/clickambassador/quickstart-mcp.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clickambassador/quickstart-mcp.git"
+  },
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "@clickambassador/mcp": "^0.1.0",
+    "@clickambassador/mcp": "^0.1.1",
     "@modelcontextprotocol/sdk": "^1.0.0"
   }
 }
