@@ -18,7 +18,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "@clickambassador/mcp": "^0.1.1",
+    "@clickambassador/mcp": "^0.1.9",
     "@modelcontextprotocol/sdk": "^1.0.0"
   }
 }
