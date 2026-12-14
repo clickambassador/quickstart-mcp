@@ -141,14 +141,15 @@ Four layers, from the one you cannot get around to the one that is only advice:
 
    | Flag | Effect | Business tools | Creator tools |
    | --- | --- | --- | --- |
-   | (none) | Everything the token allows | 127 | 94 |
-   | `--no-money` | Hides the 7 tools that move money: `campaigns_fund`, `campaigns_refund`, `orders_place`, `orders_pay`, `orders_approve`, `participations_activity_bonus_pay`, `creator_payouts_request` | 121 | 93 |
-   | `--read-only` | Hides every tool that changes something (so also every money tool) | 53 | 50 |
+   | (none) | Everything the token allows | 191 | 106 |
+   | `--no-money` | Hides the 14 tools that move money or commit it: `campaigns_fund`, `campaigns_budget_lower`, `campaigns_refund`, `orders_place`, `orders_pay`, `orders_approve`, `participations_terms_set`, `participations_activity_bonus_pay`, `publications_review`, `publications_views_approve`, `publications_metrics_record`, `conversions_report`, `creator_payouts_request`, `payout_profile_update` | 179 | 104 |
+   | `--read-only` | Hides every tool that changes something (so also every money tool) | 76 | 55 |
    | `--audience business\|creator` | Only this side's tools. Default: the token's side | | |
 
    A hidden tool cannot be called by name either. The hosted server has no flags: there, use the token's scopes.
-3. **Dry run.** Seven tools take `dry_run: true` (`campaigns_publish`, `campaigns_fund`, `orders_place`,
-   `creator_campaigns_join`, `creator_invitations_accept`, `creator_publications_submit`, `creator_payouts_request`):
+3. **Dry run.** Most business tools that change something take `dry_run: true` (`campaigns_create`,
+   `campaigns_update`, `campaigns_publish`, `campaigns_fund`, `orders_place` and 80 more), and four creator tools
+   (`creator_campaigns_join`, `creator_invitations_accept`, `creator_publications_submit`, `creator_payouts_request`):
    the API validates and answers as the real call would, and changes nothing. Ask for it: "dry-run it first".
 4. **Hints and confirmations.** Each tool carries `readOnlyHint`, `destructiveHint` and `idempotentHint`, which
    clients use to decide when to ask you. Keep "always allow" for read-only tools; let the client ask for the rest.
